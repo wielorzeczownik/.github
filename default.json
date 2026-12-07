@@ -37,6 +37,12 @@
       "semanticCommitType": "ci"
     },
     {
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["dtolnay/rust-toolchain"],
+      "matchUpdateTypes": ["digest"],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
+    },
+    {
       "matchManagers": ["custom.regex"],
       "matchFileNames": [".github/workflows/**"],
       "semanticCommitType": "ci"

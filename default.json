@@ -53,6 +53,10 @@
       "versioning": "semver"
     },
     {
+      "matchManagers": ["cargo"],
+      "rangeStrategy": "bump"
+    },
+    {
       "matchManagers": ["dockerfile"],
       "matchDepTypes": ["final"],
       "semanticCommitType": "fix"

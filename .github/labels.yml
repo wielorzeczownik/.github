@@ -1,0 +1,45 @@
+- name: bug
+  color: "#d73a4a"
+  description: Something isn't working
+- name: enhancement
+  color: "#a2eeef"
+  description: New feature or request
+- name: breaking change
+  color: "#b60205"
+  description: Carries a Conventional Commits bang
+- name: documentation
+  color: "#0075ca"
+  description: Improvements or additions to documentation
+- name: ci
+  color: "#fbca04"
+  description: CI and workflows
+- name: tests
+  color: "#c5def5"
+  description: Test changes
+- name: dependencies
+  color: "#0366d6"
+  description: Dependency updates
+- name: security
+  color: "#d1242f"
+  description: Fixes a known vulnerability
+- name: "size:XS"
+  color: "#0e8a16"
+  description: Under 10 changed lines, lockfiles excluded
+- name: "size:S"
+  color: "#5ebd3e"
+  description: 10 to 29 changed lines, lockfiles excluded
+- name: "size:M"
+  color: "#fbca04"
+  description: 30 to 99 changed lines, lockfiles excluded
+- name: "size:L"
+  color: "#fe7d37"
+  description: 100 to 499 changed lines, lockfiles excluded
+- name: "size:XL"
+  color: "#d93f0b"
+  description: 500 or more changed lines, lockfiles excluded
+- name: "autorelease: pending"
+  color: "#ededed"
+  description: Release PR waiting to be merged
+- name: "autorelease: tagged"
+  color: "#ededed"
+  description: Release PR that has been released

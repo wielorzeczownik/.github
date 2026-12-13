@@ -13,6 +13,10 @@
     "customManagers:githubActionsVersions"
   ],
   "osvVulnerabilityAlerts": true,
+  "labels": ["dependencies"],
+  "vulnerabilityAlerts": {
+    "labels": ["dependencies", "security"]
+  },
   "prHourlyLimit": 0,
   "rebaseWhen": "auto",
   "minimumReleaseAge": "3 days",

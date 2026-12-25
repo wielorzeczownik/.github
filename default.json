@@ -32,7 +32,7 @@
       "minimumReleaseAge": null
     },
     {
-      "matchFileNames": ["**/docker-compose*.example.yml"],
+      "matchFileNames": ["**/docker-compose*.example.yml", "**/compose*.example.yaml"],
       "enabled": false
     },
     {
